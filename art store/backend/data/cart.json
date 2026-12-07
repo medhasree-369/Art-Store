@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": " Resin key Chain ",
+    "price": 150,
+    "originalPrice": 220,
+    "currency": "INR",
+    "image": "https://i.pinimg.com/736x/e4/e1/39/e4e13951aac308a2c09afc832a508fe5.jpg",
+    "category": "Resin Art",
+    "rating": 4.5,
+    "reviews": 128,
+    "description": "Colorful resin key chain with a smooth finish.",
+    "quantity": 1
+  },
+  
+  {
+    "id": 4,
+    "name": " Resin clock ",
+    "price": 450,
+    "originalPrice": 600,
+    "currency": "INR",
+    "image": "https://i.pinimg.com/1200x/5f/35/ff/5f35ff8480e75a5b5118b2cc33c17c58.jpg",
+    "category": "Resin Art",
+    "rating": 4.6,
+    "reviews": 210,
+    "description": "Beautiful resin clock with a modern design  ( length 12 inches width 12 inches height 2 inches ).",
+    "quantity": 1
+  }
+]
